@@ -44,7 +44,7 @@ const CONTACT_DETAILS = [
   {
     icon: <MapPin className="w-5 h-5" />,
     label: "Office",
-    value: "104-105, Satguru Parinay, Opp C-21 Mall, A.B. Road, Indore – 452010, MP",
+    value: "House No. 03, Laxman Nagar, AB Road, Dewas, Madhya Pradesh 455001",
     href: null,
   },
 ]
